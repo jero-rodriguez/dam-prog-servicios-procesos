@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>ut01</module>
+        <module>ut02</module>
     </modules>
 
     <properties>

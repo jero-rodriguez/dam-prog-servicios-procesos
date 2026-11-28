@@ -1,4 +1,4 @@
-package es.dam;
+package es.dam.ut1;
 
 public class Sumar {
 
